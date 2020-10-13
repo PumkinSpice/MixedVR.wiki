@@ -57,5 +57,6 @@ Prerequisites: Make sure you have the *latest version* of OpenVR advanced settin
 
 
 * **My space calibrator window and/or OpenVR advanced settings window is blank in VR.** This is caused by the wrong GPU being selected for the program. See https://i.imgur.com/U6sdPsd.png (note: some people have reported this still doesn’t help space calibrator. In that case you can do all of the calibrating outside of VR from the window that opens on the desktop. It’s just a bit more difficult to make sure you’ve got everything lined up, but can still be done!)
+* **Known Bug:** Whenever you start SteamVR, the room setup will want to run. You can just skip it by bringing up the steamVR menu and starting a game. This should be fixed eventually in OpenVR Advanced Settings.
 
 
