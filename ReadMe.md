@@ -1,0 +1,61 @@
+Note! Much of this was originally adapted from here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup -- I just reworked them to be more specific to WMR, and just a tad more detailed to answer questions many people will have as they set up. Many thanks to Pushrax, kaaori, and the whole space cal dev team for doing all this work to begin with!
+
+**Calibrating with Index controllers (same with Vive trackers):**
+
+Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just front-facing tracking and 2 gives you full 360), 2 index controllers (duh), and two tracking dongles. The tracking dongles are the tricky part: they’re sold out from tundra labs until Jan 2021, are $40/each from virtual builds, and valve no longer sells the steam controller dongles. If you have a Vive, Cosmos Elite, or Index HMD already, it can be plugged in to just USB and power and used in place of two dongles. You can also use the dongles from Vive trackers if you have those (though then you can’t use trackers and index controllers at the same time, of course!)
+
+1.	Have your WMR all set up with the WMR portal, controllers and all. Set up for room scale. Install Windows Mixed Reality for SteamVR from Steam. Make sure the tracking is solid. If your WMR tracking isn’t good, you’ll have drift when combined with lighthouse tracking. Some general tips: your room lighting should be good, but from ‘non natural’ sources. Sunlight shouldn’t be coming in from windows and make sure there’s nothing reflective in the room (these two can mess up both WMR and lighthouse tracking). Make sure your walls/floor aren’t all one plain color and are different enough from each other.
+2.	In steamVR, make sure the chaperone it brings in (it uses the one you set up with WMR) matches what you set up. Sometimes steamVR flips it around for some reason. I’m not sure how to fix that!
+3.	Exit out of all VR – SteamVR and WMR portal. Steam itself also.
+4.	Set up your lighthouses. If you’re using just 1 1.0, it needs to be on channel A. If using 2 1.0 they need to be on channels B&C. Channel doesn’t matter for 2.0 lighthouses, but each one needs to be on a different channel.
+5.	Install OpenVR Space Calibrator (has to be AT LEAST version 1.1)
+6.	Plug in ONE dongle, or make sure your ‘other HMD’ is plugged into power & USB only
+7.	Start up VR however you do that. You do not *have* to turn on your WMR controllers at this point
+8.	In the steamVR status window (the one that opens on the desktop, not in VR), go menu->devices->pair controller
+9.	It should come up with a screen that asks which kind of device you want to pair. If it doesn’t, space calibrator didn’t install correctly. We’re going to assume here that it did.
+10.	Follow the instructions for the first controller. Then (if you’re using dongles rather than another HMD) turn off the controller, unplug the dongle, and plug another dongle into a different port. If you’re using an HMD just leave the controller on. Then repeat steps 7-8.
+11.	Now plug the other dongle back in and turn on the first controller. Your status window should show the controllers and lighthouses. If the lighthouses don’t show up or you keep seeing them appear and disappear, it’s likely they’re on the wrong channels. Again we’ll assume all is good.
+12.	Exit out of steamVR.
+13.	Go back into SteamVR, this time wearing the HMD and with your WMR controllers on. Once loaded into home, bring up the SteamVR menu and there should be a small button on the bottom left that brings up space calibrator. If it bring up a blank screen that’s a GPU issue. We’re again assuming it comes up as it should. Click ‘paste chaperone bounds’ on the bottom of the space calibrator menu
+14.	Turn on one (or both if you want) Index controller.
+15.	On the space calibrator screen, the left side should show your WMR devices and the right side should show your lighthouse devices. Both sides have a drop-down menu and sometimes you have to manually pick the universe you want to use from there. Pick a WMR controller on the left and an index controller on the right. You should probably pick the same ‘hand’ (there’s an ‘identify’ button that makes the controllers you’ve picked vibrate.
+16.	With the WMR and Index controller you’ve picked in the same hand (and make sure the tracking rings on the WMR controller and the sensor arc on the Index controllers aren’t occluded from the HMD or lighthouses), click ‘calibrate’. Now start slowly moving the hand holding both controllers around in a figure 8 pattern, back and forth and in and out. The HMD needs to be able to see the WMR controller while doing this so don’t swing wildly or like over your head or behind your back. After 10-20 seconds the index controller should pop into place over the WMR controller and the space calibrator window should read ‘calibration complete’.
+17.	At this point you’re all calibrated and it should save! It is likely only one of the controllers shows up when outside of the steamVR menu. Just exit out of steamVR, turn off your WMR controllers, and go back into SteamVR with your index controllers on. Both should now show up where they should. Now we’re ready to go on to setting up Advanced settings!
+
+
+**OpenVR Advanced settings setup:**
+
+Prerequisites: Make sure you have the *latest version* of OpenVR advanced settings. If you’re getting it from GitHub, it’s the one from Ykeara’s repo. Matzman666’s is deprecated. You can also install directly from Steam. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
+
+1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
+2.	In OpenVR advanced settings, have the following options checked in the settings section:
+
+        Allow external edits
+
+        ‘Force use SteamVR chaperone bounds (experimental)’
+
+3.	Restart SteamVR (exiting out, then turning on the controllers should start it back up)
+4.	On restart, SteamVR’s room calibration menu should run.
+5.	Set it up, and you’ll get put in SteamVR home afterward. You should have a steamVR chaperone like you would with a native SteamVR HMD!
+6.	In the Advanced Settings menu, click on the ‘chaperone’ tab.
+7.	Click ‘new profile’ and check off everything to save it to that profile.
+8.	Name it, click ‘save’ and from then on if something messes up, you should be able to just click on that profile to get everything back.
+9.	That’s it! You should be good from now on.
+
+
+**Troubleshooting:**
+
+* **I get the message ‘bluetooth not found’.** This is normal! SteamVR is looking for the Bluetooth built in to Vive and Index HMDs. It’s only used for power saving features (turning the lighthouses on/off automatically, which IME is way too slow. I have them plugged into smart plugs and just tell them to turn on/off with my voice)
+* **My controllers won’t calibrate/I get the message ‘calibration failed’ or similar.** This usually indicates your lighthouses aren’t on the correct channels/there’s a channel conflict. 1.0 lighthouses tell you their channel on the physical lighthouse or you can hover over them in the steamVR status window, and 2.0 lighthouses will show if you hover over them on the steamVR status window. To change the channels, on 1.0 lighthouses there’s a small button you can press, and on the 2.0 lighthouses there’s a small pinhole you have to use a pin to press. Just press one of them a couple times and ignore the other and the channel conflict should resolve itself.
+* **The lighthouses don’t show up on the steamVR status window.** The lighthouses do not show up until you have paired and are tracking at least one index controller. If They don’t show up after or keep appearing/disappearing there is either a channel conflict (see above) or you have a large enough occluded spot the lighthouses lose ‘sight’ of the controllers.
+* **My controllers are going nuts.** This can be caused by USB 3.0 and/or 2.4Ghz radio interference. I’ve found plugging the dongles into 2.0 ports instead of 3.0 ports usually fixes the issue.
+* **My playspaces keep drifting apart.** This is usually caused by the HMD losing tracking of its playspace and then over/under correcting when it finds it again. Usually just a quick recalibration fixes it (you can use the HMD for quick recalibration so you don’t have to dig out the WMR controllers – the drift usually isn’t bad enough that you can’t use the index controllers to select the HMD for calibration and then clicking the ‘calibrate’ button with one Index controller pressed to the HMD. Just don’t cover the HMD cameras while doing this!). If it happens often you need to do a good analysis of your playspace and make sure there’s nothing that would confuse the HMD.
+* **Space calibrator won’t load and I get an exe error on starting SteamVR.** Make sure add-ons aren’t being blocked and/or you’re not in ‘safe mode’ on SteamVR. This is checked by going to the ‘startup/shutdown’ section of SteamVR settings (‘choose startup overlays’ and ‘manage addons’)
+* **I don’t have the option to pair controllers after installing space calibrator, but space calibrator does start up and my dongles are plugged in.** Sometimes space calibrator doesn’t write to VRsettings as it should. This usually happens if steam was open when you installed it. You can either tell Advanced Settings to allow multiple drivers if you’ve already installed that, or manually set it in versettings. This is found in: <steaminstallpath>/config/steamvr.vrsettings - add this line under under `"steamvr" : {` :
+
+     `"activateMultipleDrivers" : true,`
+
+
+* **My space calibrator window and/or OpenVR advanced settings window is blank in VR.** This is caused by the wrong GPU being selected for the program. See https://i.imgur.com/U6sdPsd.png (note: some people have reported this still doesn’t help space calibrator. In that case you can do all of the calibrating outside of VR from the window that opens on the desktop. It’s just a bit more difficult to make sure you’ve got everything lined up, but can still be done!)
+
+
