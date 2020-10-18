@@ -10,7 +10,7 @@ Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just
 2.	In steamVR, make sure the chaperone it brings in (it uses the one you set up with WMR) matches what you set up. Sometimes steamVR flips it around for some reason. I’m not sure how to fix that!
 3.	Exit out of all VR – SteamVR and WMR portal. Steam itself also.
 4.	Set up your lighthouses. If you’re using just 1 1.0, it needs to be on channel A. If using 2 1.0 they need to be on channels B&C. Channel doesn’t matter for 2.0 lighthouses, but each one needs to be on a different channel. Note the lighthouses do *not* connect to the PC in any way: they only need to be powered up and pointing at the playspace (and looking at each other if version 1.0). **IMPORTANT**: Do NOT update your lighthouses if they're version 1.0! This WILL brick them!
-5.	Install OpenVR Space Calibrator (has to be AT LEAST version 1.1)
+5.	Install [OpenVR Space Calibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases) (has to be AT LEAST version 1.1)
 6.	Plug in ONE dongle, or make sure your ‘other HMD’ is plugged into power & USB only
 7.	Start up VR however you do that. You do not *have* to turn on your WMR controllers at this point
 8.	In the steamVR status window (the one that opens on the desktop, not in VR), go menu->devices->pair controller
@@ -27,7 +27,7 @@ Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just
 
 **OpenVR Advanced settings setup:**
 
-Prerequisites: Make sure you have the *latest version* of OpenVR advanced settings. If you’re getting it from GitHub, it’s the one from Ykeara’s repo. Matzman666’s is deprecated. You can also install directly from Steam. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
+Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). If you’re getting it from GitHub, it’s the one from [Ykeara's repo](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases). Matzman666’s is deprecated. You can also install directly from Steam. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
 
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
 2.	In OpenVR advanced settings, have the following options checked in the settings section:
@@ -64,7 +64,7 @@ Prerequisites: Make sure you have the *latest version* of OpenVR advanced settin
 
 **FAQ**
 
-* **Can I do this with other HMD's?** Yes: the original instructions from the Space Calibrator team are for the Vive trackers with Rift CV1 and can be adapted for *any* PCVR HMD. This includes the Oculus Quest and Quest 2, through either Virtual Desktop or with Oculus Link. Note it IS a little more tricky for Quest and Quest 2. Over link it requires a recalibration each time SteamVR is started or the HMD wakes from sleep. On VD there is a mode that keeps it centered, but at the cost of moving the chaperone around instead so your chaperone becomes inaccurate over time and you eventually hit your walls. Initial testing to force the steamVR native chaperone with OpenVR Advanced settings has not yet been successful but that doesn't mean it's a lost cause. Just requires more experimentation. Use of this with other HMDs such as google cardboard or Oculus Go along with RiftCat/vridge has not been tested as far as I know but should be theoretically possible! Please let me know if you have tested such a setup.
+* **Can I do this with other HMD's?** Yes: the original instructions from the Space Calibrator team are for the Vive trackers with Rift CV1 and can be adapted for *any* PCVR HMD. This includes the Oculus Quest and Quest 2, through either [Virtual Desktop](https://www.vrdesktop.net/) or with Oculus Link. Note it IS a little more tricky for Quest and Quest 2. Over link it requires a recalibration each time SteamVR is started or the HMD wakes from sleep. On VD there is a mode that keeps it centered, but at the cost of moving the chaperone around instead so your chaperone becomes inaccurate over time and you eventually hit your walls. Initial testing to force the steamVR native chaperone with OpenVR Advanced settings has not yet been successful but that doesn't mean it's a lost cause. Just requires more experimentation. Use of this with other HMDs such as google cardboard or Oculus Go along with [Riftcat/Vridge](https://riftcat.com/vridge) has not been tested as far as I know but should be theoretically possible! Please let me know if you have tested such a setup.
 
 **Other Resources**
 
