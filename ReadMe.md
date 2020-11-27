@@ -1,8 +1,10 @@
-Note! Much of this was originally adapted from here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup -- I just reworked them to be more specific to WMR, and just a tad more details to answer questions many people will have as they set up. Many thanks to Pushrax and the whole space cal dev team for doing all this work to begin with!
+## Intro
 
-Note 2: MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Much of that is still relevant if you do better with video guides, though he adds a few extra unneeded steps! After following that, come back here to see how to set up Advanced Settings for better SteamVR integration.
+Much of this was originally adapted from here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup -- I just reworked them to be more specific to WMR, and just a tad more details to answer questions many people will have as they set up. Many thanks to Pushrax and the whole space cal dev team for doing all this work to begin with!
 
-**Calibrating with Index controllers (same with Vive trackers):**
+MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Much of that is still relevant if you do better with video guides, though he adds a few extra unneeded steps! After following that, come back here to see how to set up Advanced Settings for better SteamVR integration.
+
+## Calibrating with Index controllers (and Vive trackers):
 
 Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just front-facing tracking and 2 gives you full 360), 2 index controllers (duh), and two tracking dongles. The tracking dongles are the tricky part: they’re sold out from tundra labs until Jan 2021, are $40/each from virtual builds, and valve no longer sells the steam controller dongles. If you have a Vive, Cosmos Elite, or Index HMD already, it can be plugged in to just USB and power and used in place of two dongles. You can also use the dongles from Vive trackers if you have those (though then you can’t use trackers and index controllers at the same time, of course!)
 
@@ -25,7 +27,7 @@ Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just
 17.	At this point you’re all calibrated and it should save! It is likely only one of the controllers shows up when outside of the steamVR menu. Just exit out of steamVR, turn off your WMR controllers, and go back into SteamVR with your index controllers on. Both should now show up where they should. Now we’re ready to go on to setting up Advanced settings!
 
 
-**Using SteamVR chaperone instead of WMR bounds**
+## Using SteamVR chaperone instead of WMR bounds
 
 Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). If you’re getting it from GitHub, it’s the one from [Ykeara's repo](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases). Matzman666’s is deprecated. You can also install directly from Steam, which allows you to get automatic updates. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
 
@@ -46,7 +48,7 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 10.	That’s it! You should be good from now on. Each time you start VR, just turn on the Index controllers and you'll be launched into SteamVR (completely bypassing WMR), so essentially you have a fully native SteamVR experience.
 
 
-**Troubleshooting:**
+## Troubleshooting:
 
 * **I get the message ‘bluetooth not found’.** This is normal! SteamVR is looking for the Bluetooth built in to Vive and Index HMDs. It’s only used for power saving features (turning the lighthouses on/off automatically, which IME is way too slow. I have them plugged into smart plugs and just tell them to turn on/off with my voice)
 * **I am trying this with OG Vive wands but they are never seen**. This guide is for use with Index controllers. You can use it for Vive wands but they only work in conjunction with OG (version 1.0) lighthouses!
@@ -63,10 +65,10 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 * **My space calibrator window and/or OpenVR advanced settings window is blank in VR.** This is caused by the wrong GPU being selected for the program. See https://i.imgur.com/U6sdPsd.png (note: some people have reported this still doesn’t help space calibrator. In that case you can do all of the calibrating outside of VR from the window that opens on the desktop. It’s just a bit more difficult to make sure you’ve got everything lined up, but can still be done!)
 * **Known Bug:** Whenever you start SteamVR, the room setup will want to run. You can just skip it by bringing up the steamVR menu and starting a game. This should be fixed eventually in OpenVR Advanced Settings.
 
-**FAQ**
+## FAQ
 
 * **Can I do this with other HMD's?** Yes: the original instructions from the Space Calibrator team are for the Vive trackers with Rift CV1 and can be adapted for *any* PCVR HMD. This includes the Oculus Quest and Quest 2, through either [Virtual Desktop](https://www.vrdesktop.net/) or with Oculus Link. Note it IS a little more tricky for Quest and Quest 2. Over link it requires a recalibration each time SteamVR is started or the HMD wakes from sleep. On VD there is a mode that keeps it centered, but at the cost of moving the chaperone around instead so your chaperone becomes inaccurate over time and you eventually hit your walls. Initial testing to force the steamVR native chaperone with OpenVR Advanced settings has not yet been successful but that doesn't mean it's a lost cause. Just requires more experimentation. Use of this with other HMDs such as google cardboard or Oculus Go along with [Riftcat/Vridge](https://riftcat.com/vridge) has not been tested as far as I know but should be theoretically possible! Please let me know if you have tested such a setup.
 
-**Other Resources**
+## Other Resources
 
 The space calibrator github has an extensive FAQ and troubleshooting section for anything not covered here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Troubleshooting-and-FAQ
