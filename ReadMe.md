@@ -67,6 +67,10 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 
 ## FAQ
 
+* **I think I messed something up. How do I start from scratch?** You'll want to simply to reset the following: 
+  * Windows Mixed Reality Home: https://www.tenforums.com/tutorials/121194-reset-windows-mixed-reality-home-default-windows-10-a.html
+  * SteamVR and OpenVR Space Calibrator config: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Troubleshooting-and-FAQ#config-cleanup-list-from-dj-lukislt 
+  * OVR Advanced Settings file: `%appdata%/AdvancedSettings-Team/OVR Advanced Settings.ini`
 * **Can I do this with other HMD's?** Yes: the original instructions from the Space Calibrator team are for the Vive trackers with Rift CV1 and can be adapted for *any* PCVR HMD. This includes the Oculus Quest and Quest 2, through either [Virtual Desktop](https://www.vrdesktop.net/) or with Oculus Link. Note it IS a little more tricky for Quest and Quest 2. Over link it requires a recalibration each time SteamVR is started or the HMD wakes from sleep. On VD there is a mode that keeps it centered, but at the cost of moving the chaperone around instead so your chaperone becomes inaccurate over time and you eventually hit your walls. Initial testing to force the steamVR native chaperone with OpenVR Advanced settings has not yet been successful but that doesn't mean it's a lost cause. Just requires more experimentation. Use of this with other HMDs such as google cardboard or Oculus Go along with [Riftcat/Vridge](https://riftcat.com/vridge) has not been tested as far as I know but should be theoretically possible! Please let me know if you have tested such a setup.
 
 ## Other Resources
