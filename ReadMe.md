@@ -25,9 +25,9 @@ Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just
 17.	At this point you’re all calibrated and it should save! It is likely only one of the controllers shows up when outside of the steamVR menu. Just exit out of steamVR, turn off your WMR controllers, and go back into SteamVR with your index controllers on. Both should now show up where they should. Now we’re ready to go on to setting up Advanced settings!
 
 
-**OpenVR Advanced settings setup:**
+**Using SteamVR chaperone instead of WMR bounds**
 
-Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). If you’re getting it from GitHub, it’s the one from [Ykeara's repo](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases). Matzman666’s is deprecated. You can also install directly from Steam. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
+Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). If you’re getting it from GitHub, it’s the one from [Ykeara's repo](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases). Matzman666’s is deprecated. You can also install directly from Steam, which allows you to get automatic updates. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
 
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
 2.	In OpenVR advanced settings, have the following options checked in the settings section:
@@ -42,7 +42,8 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 6.	In the Advanced Settings menu, click on the ‘chaperone’ tab.
 7.	Click ‘new profile’ and check off everything to save it to that profile.
 8.	Name it, click ‘save’ and from then on if something messes up, you should be able to just click on that profile to get everything back.
-9.	That’s it! You should be good from now on.
+9.      Now you can open up Windows Mixed Reality Portal on your PC and switch "Room boundary visuals" to the off position, so long as you only plan to use SteamVR and not WMR. 
+10.	That’s it! You should be good from now on. Each time you start VR, just turn on the Index controllers and you'll be launched into SteamVR (completely bypassing WMR), so essentially you have a fully native SteamVR experience.
 
 
 **Troubleshooting:**
