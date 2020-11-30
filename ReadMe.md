@@ -6,8 +6,14 @@ MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [
 
 ## Calibrating with Index controllers (and Vive trackers):
 
-Prerequisites: at least 1 lighthouse (1.0 or 2.0 – 1 lighthouse gives you just front-facing tracking and 2 gives you full 360), 2 index controllers (duh), and two tracking dongles. The tracking dongles are the tricky part: they’re sold out from tundra labs until Jan 2021, are $40/each from virtual builds, and valve no longer sells the steam controller dongles. If you have a Vive, Cosmos Elite, or Index HMD already, it can be plugged in to just USB and power and used in place of two dongles. You can also use the dongles from Vive trackers if you have those (though then you can’t use trackers and index controllers at the same time, of course!)
+**Prerequisites:** 
+* At least 1 lighthouse (1.0 or 2.0)
+  * 1 lighthouse gives you just front-facing tracking and 2 gives you full 360
+* 2 Index controllers 
+* Two tracking dongles
+  * The tracking dongles are the tricky part: they’re sold out from tundra labs until Jan 2021, are $40/each from virtual builds, and valve no longer sells the steam controller dongles. If you have a Vive, Cosmos Elite, or Index HMD already, it can be plugged in to just USB and power and used in place of two dongles. You can also use the dongles from Vive trackers if you have those (though then you can’t use trackers and index controllers at the same time, of course!)
 
+**Steps:**
 1.	Have your WMR all set up with the WMR portal, controllers and all. Set up for room scale. Install Windows Mixed Reality for SteamVR from Steam. Make sure the tracking is solid. If your WMR tracking isn’t good, you’ll have drift when combined with lighthouse tracking. Some general tips: your room lighting should be good, but from ‘non natural’ sources. Sunlight shouldn’t be coming in from windows and make sure there’s nothing reflective in the room (these two can mess up both WMR and lighthouse tracking). Make sure your walls/floor aren’t all one plain color and are different enough from each other.
 2.	In steamVR, make sure the chaperone it brings in (it uses the one you set up with WMR) matches what you set up.
 3.	Exit out of all VR – SteamVR and WMR portal. Steam itself also.
