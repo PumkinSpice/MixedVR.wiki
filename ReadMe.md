@@ -52,7 +52,7 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 6.	In the Advanced Settings menu, click on the ‘chaperone’ tab.
 7.	Click ‘new profile’ and check off everything to save it to that profile.
 8.	Name it, click ‘save’ and from then on if something messes up, you should be able to just click on that profile to get everything back.
-9.      Now you can open up Windows Mixed Reality Portal on your PC and switch "Room boundary visuals" to the off position, so long as you only plan to use SteamVR and not WMR. 
+9. Now you can open up Windows Mixed Reality Portal on your PC and switch "Room boundary visuals" to the off position, so long as you only plan to use SteamVR and not WMR. 
 10.	That’s it! You should be good from now on. Each time you start VR, just turn on the Index controllers and you'll be launched into SteamVR (completely bypassing WMR), so essentially you have a fully native SteamVR experience.
 
 
