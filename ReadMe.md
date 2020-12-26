@@ -6,7 +6,7 @@ MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [
 
 For more information and troubleshooting setup, please see the [Mixed VR](https://www.reddit.com/r/MixedVR/) subreddit.
 
-## Calibrating with Index controllers (and Vive trackers):
+##  Calibrating with Index controllers (and Vive trackers):
 
 **Prerequisites:** 
 * At least 1 lighthouse (1.0 or 2.0)
@@ -32,12 +32,12 @@ For more information and troubleshooting setup, please see the [Mixed VR](https:
 14.	Turn on one (or both if you want) Index controller.
 15.	On the space calibrator screen, the left side should show your WMR devices and the right side should show your lighthouse devices. Both sides have a drop-down menu and sometimes you have to manually pick the universe you want to use from there. Pick a WMR controller on the left and an index controller on the right. You should probably pick the same ‘hand’ (there’s an ‘identify’ button that makes the controllers you’ve picked vibrate).
 16.	With the WMR and Index controller you’ve picked in the same hand (and make sure the tracking rings on the WMR controller and the sensor arc on the Index controllers aren’t occluded from the HMD or lighthouses), click ‘calibrate’. Now start slowly moving the hand holding both controllers around in a figure 8 pattern, back and forth and in and out. The HMD needs to be able to see the WMR controller while doing this so don’t swing wildly or like over your head or behind your back. After 10-20 seconds the index controller should pop into place over the WMR controller and the space calibrator window should read ‘calibration complete’.
-17.	At this point you’re all calibrated and it should save! You only need to and should only "calibrate" one controller (this is because you're not actually calibrating controllers, you're calibrating the WMR and SteamVR play spaces _using_ a controller). It is likely only one of the controllers shows up when outside of the steamVR menu. Just exit out of steamVR, turn off your WMR controllers, and go back into SteamVR with your index controllers on. Both should now show up where they should. Now we’re ready to go on to setting up Advanced settings!
-
+17.	At this point you’re all calibrated and it should save! You only need to and should only "calibrate" one controller (this is because you're not actually calibrating controllers, you're calibrating the WMR and SteamVR play spaces _using_ a controller). It is likely only one of the controllers shows up when outside of the steamVR menu. Just exit out of steamVR, turn off your WMR controllers, and go back into SteamVR with your index controllers on. Both should now show up where they should. 
+18. Now we’re ready to go on to disabling the WMR bounds in favor of the SteamVR chaperone!
 
 ## Using SteamVR chaperone instead of WMR bounds
 
-Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). If you’re getting it from GitHub, it’s the one from [Ykeara's repo](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases). Matzman666’s is deprecated. You can also install directly from Steam, which allows you to get automatic updates. Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
+Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). If you’re getting it from GitHub, it’s the one from [Ykeara's repo](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases). Matzman666’s is deprecated. You can also install directly from Steam, which allows you to get automatic updates (recommended). Please consider donating via the ‘downloadable content’ for the OVRAS dev team. They have done some freakin top notch things here not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
 
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
 2.	In OpenVR advanced settings, have the following options checked in the settings section:
@@ -46,7 +46,7 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 
         ‘Force use SteamVR chaperone bounds (experimental)’
 
-3.	Restart SteamVR (exiting out, then turning on the controllers should start it back up)
+3.	Restart SteamVR (exiting out, then turning on the Index controllers should start it back up)
 4.	On restart, SteamVR’s room calibration menu should run.
 5.	Set it up, and you’ll get put in SteamVR home afterward. You should have a steamVR chaperone like you would with a native SteamVR HMD! Note that sometimes WMR rotates the playspace it sends to SteamVR by 90 degrees. You can correct this each session using the "Offset" tab of OpenVR Advanced Settings. There appear to be [ways to fix this in a persistent way](https://steamcommunity.com/games/719950/announcements/detail/1631902387970067805) with WMR for SteamVR, but we haven't been able to get them to work yet. Here's [another discussion](https://www.reddit.com/r/WindowsMR/comments/efqfpt/steamvr_games_starting_turned_90_degrees_right_on/) of the issue.
 6.	In the Advanced Settings menu, click on the ‘chaperone’ tab.
@@ -54,14 +54,15 @@ Prerequisites: Make sure you have the *latest version* of [OpenVR Advanced Setti
 8.	Name it, click ‘save’ and from then on if something messes up, you should be able to just click on that profile to get everything back.
 9. Now you can open up Windows Mixed Reality Portal on your PC and switch "Room boundary visuals" to the off position, so long as you only plan to use SteamVR and not WMR. 
 10.	That’s it! You should be good from now on. Each time you start VR, just turn on the Index controllers and you'll be launched into SteamVR (completely bypassing WMR), so essentially you have a fully native SteamVR experience.
+11. You've probably noticed by now that your Lighthouses stay on all the time. This can be rather annoying, especially if you or someone in your household can hear the high pitch sound they emit. They stay on because the bluetooth settings are disabled in SteamVR in MixedVR setups (normally SteamVR shuts them down automatically using bluetooth when you quit SteamVR). monstermac77 has created a script that mimics this typical SteamVR's start/shutdown procedure as well as automates some other common VR routines (like quitting Steam's Room Setup and unplugging your headset). You can find the script here: https://github.com/monstermac77/vr#start-upshutdown
 
 
 ## Troubleshooting:
 
-* **I get the message ‘bluetooth not found’.** This is normal! SteamVR is looking for the Bluetooth built in to Vive and Index HMDs. It’s only used for power saving features (turning the lighthouses on/off automatically). You can take a look at these scripts that monstermac77 made that will automate the startup/shutdown of your lighthouses: https://github.com/monstermac77/vr#start-upshutdown
 * **I am trying this with OG Vive wands but they are never seen**. This guide is for use with Index controllers. You can use it for Vive wands but they only work in conjunction with OG (version 1.0) lighthouses!
 * **My controllers won’t calibrate/I get the message ‘calibration failed’ or similar.** This usually indicates your lighthouses aren’t on the correct channels/there’s a channel conflict. 1.0 lighthouses tell you their channel on the physical lighthouse or you can hover over them in the steamVR status window, and 2.0 lighthouses will show if you hover over them on the steamVR status window. To change the channels, on 1.0 lighthouses there’s a small button you can press, and on the 2.0 lighthouses there’s a small pinhole you have to use a pin to press. Just press one of them a couple times and ignore the other and the channel conflict should resolve itself.
 * **The lighthouses don’t show up on the steamVR status window.** The lighthouses do not show up until you have paired and are tracking at least one index controller. If They don’t show up after or keep appearing/disappearing there is either a channel conflict (see above) or you have a large enough occluded spot the lighthouses lose ‘sight’ of the controllers.
+* **I get the message ‘bluetooth not found’.** This is normal! SteamVR is looking for the Bluetooth built in to Vive and Index HMDs. It’s only used for power saving features (turning the lighthouses on/off automatically). You can take a look at these scripts that monstermac77 made that will automate the startup/shutdown of your lighthouses: https://github.com/monstermac77/vr#start-upshutdown
 * **My controllers are going nuts.** This can be caused by USB 3.0 and/or 2.4Ghz radio interference. I’ve found plugging the dongles into 2.0 ports instead of 3.0 ports usually fixes the issue. It also helps to put them on extensions and bring them away from each other and closer to your playspace.
 * **My playspaces keep drifting apart.** This is usually caused by the HMD losing tracking of its playspace and then over/under correcting when it finds it again. Usually just a quick recalibration fixes it (you can use the HMD for quick recalibration so you don’t have to dig out the WMR controllers – the drift usually isn’t bad enough that you can’t use the index controllers to select the HMD for calibration and then clicking the ‘calibrate’ button with one Index controller pressed to the HMD. Just don’t cover the HMD cameras while doing this!). If it happens often you need to do a good analysis of your playspace and make sure there’s nothing that would confuse the HMD.
 * **Space calibrator won’t load and I get an exe error on starting SteamVR.** Make sure add-ons aren’t being blocked and/or you’re not in ‘safe mode’ on SteamVR. This is checked by going to the ‘startup/shutdown’ section of SteamVR settings (‘choose startup overlays’ and ‘manage addons’)
