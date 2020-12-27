@@ -42,7 +42,7 @@ For more information and troubleshooting setup, please see the [Mixed VR](https:
 
 **Steps:**
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
-2.	In OpenVR advanced settings, have the following options checked in the settings section:
+2.	In OpenVR advanced settings (it's an add-on, so you can find it next to space calibrator), have the following options checked in the settings section:
 
         Allow external edits
 
