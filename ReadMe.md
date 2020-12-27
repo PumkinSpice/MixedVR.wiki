@@ -38,7 +38,7 @@ For more information and troubleshooting setup, please see the [Mixed VR](https:
 ## Using SteamVR chaperone instead of WMR bounds
 
 **Prerequisites:** 
-* Download and install [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/). Please consider donating by [purchasing one of these donation packages](https://store.steampowered.com/search/?developer=OVRAS%20Team). They have done some top notch things here, not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
+* Install [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/) on Steam. Please consider donating by [purchasing one of these donation packages](https://store.steampowered.com/search/?developer=OVRAS%20Team). They have done some top notch things here, not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
 
 **Steps:**
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
