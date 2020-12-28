@@ -1,6 +1,6 @@
 ## Intro
 
-Written by [PumpkinSpice](https://www.reddit.com/user/pumkinspicetruknuts). Edited by [monstermac77](https://www.reddit.com/user/monstermac77/). For more information and troubleshooting setup, please see the [Mixed VR](https://www.reddit.com/r/MixedVR/) subreddit.
+For more information and troubleshooting setup, please see the [Mixed VR](https://www.reddit.com/r/MixedVR/) subreddit. This guide was written by [PumpkinSpice](https://www.reddit.com/user/pumkinspicetruknuts) and edited by [monstermac77](https://www.reddit.com/user/monstermac77/).
 
 Much of this was originally adapted from here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup -- I just reworked them to be more specific to WMR, and just a tad more details to answer questions many people will have as they set up. Many thanks to Pushrax and the whole space cal dev team for doing all this work to begin with!
 
