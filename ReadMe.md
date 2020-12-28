@@ -6,7 +6,7 @@ Much of this was originally adapted from here: https://github.com/pushrax/OpenVR
 
 MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Much of that is still relevant if you do better with video guides, though he adds a few extra unneeded steps! After following that, come back here to see how to set up Advanced Settings for better SteamVR integration.
 
-##  Calibrating with Index controllers (and Vive trackers):
+##  Calibrating with Index controllers (and Vive trackers)
 
 **Prerequisites:** 
 * At least 1 lighthouse (1.0 or 2.0)
