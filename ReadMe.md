@@ -1,10 +1,10 @@
 ## Intro
 
+Written by [PumpkinSpice](https://www.reddit.com/user/pumkinspicetruknuts). Edited by [monstermac77](https://www.reddit.com/user/monstermac77/). For more information and troubleshooting setup, please see the [Mixed VR](https://www.reddit.com/r/MixedVR/) subreddit.
+
 Much of this was originally adapted from here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup -- I just reworked them to be more specific to WMR, and just a tad more details to answer questions many people will have as they set up. Many thanks to Pushrax and the whole space cal dev team for doing all this work to begin with!
 
 MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Much of that is still relevant if you do better with video guides, though he adds a few extra unneeded steps! After following that, come back here to see how to set up Advanced Settings for better SteamVR integration.
-
-For more information and troubleshooting setup, please see the [Mixed VR](https://www.reddit.com/r/MixedVR/) subreddit.
 
 ##  Calibrating with Index controllers (and Vive trackers):
 
