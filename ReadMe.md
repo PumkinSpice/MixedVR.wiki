@@ -43,10 +43,8 @@ MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [
 **Steps:**
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
 2.	In OpenVR advanced settings (it's also an add-on, so you can find it next to space calibrator), have the following options checked in the settings section:
-
-        Allow external edits
-
-        ‘Force use SteamVR chaperone bounds (experimental)’
+* Allow external edits
+* Force use SteamVR chaperone bounds (experimental)
 
 3.	Restart SteamVR (exiting out, then turning on the Index controllers should start it back up)
 4.	On restart, SteamVR’s room calibration menu should run.
