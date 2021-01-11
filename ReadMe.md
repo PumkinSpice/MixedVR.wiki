@@ -13,7 +13,7 @@ MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [
   * 1 lighthouse gives you just front-facing tracking and 2 gives you full 360
 * 2 Index controllers 
 * Two tracking dongles
-  * The tracking dongles are the tricky part: they’re sold out from tundra labs until Jan 2021, are $40/each from virtual builds, and valve no longer sells the steam controller dongles. If you have a Vive, Cosmos Elite, or Index HMD already, it can be plugged in to just USB and power and used in place of two dongles. You can also use the dongles from Vive trackers if you have those (though then you can’t use trackers and index controllers at the same time, of course!)
+  * For up to date info on where to get the tracking dongles, [click here](https://www.reddit.com/r/MixedVR/comments/jz8w7h/getting_started_with_mixed_vr/gdhirkf/). If you have a Vive, Cosmos Elite, or Index HMD already, it can be plugged in to just USB and power and used in place of two dongles. You can also use the dongles from Vive trackers if you have those (though then you can’t use trackers and index controllers at the same time, of course!)
 
 **Steps:**
 1.	Have your WMR all set up with the WMR portal, controllers and all. Set up for room scale. Install Windows Mixed Reality for SteamVR from Steam. Make sure the tracking is solid. If your WMR tracking isn’t good, you’ll have drift when combined with lighthouse tracking. Some general tips: your room lighting should be good, but from ‘non natural’ sources. Sunlight shouldn’t be coming in from windows and make sure there’s nothing reflective in the room (these two can mess up both WMR and lighthouse tracking). Make sure your walls/floor aren’t all one plain color and are different enough from each other.
