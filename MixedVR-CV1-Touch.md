@@ -50,7 +50,7 @@ https://drive.google.com/file/d/1WSmpc-jI-jIa7prmv2qUmeiEf50Mwo_m/view
 
 7.	Unzip the touch SteamVR driver and copy the whole folder to your steamVR path. The default path is "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers" then open a command line and run:
 
-`C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64\vrpathreg adddriver C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink`
+> C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64\vrpathreg adddriver C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink
 
 (change out the path to your own steam/steamVR install path)
 
