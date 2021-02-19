@@ -54,7 +54,7 @@ https://drive.google.com/file/d/1WSmpc-jI-jIa7prmv2qUmeiEf50Mwo_m/view
 
 9.	Plug the power back into the G2 linkbox (or plug USB back into the PC) and wait for WMR home to come up and start working. Turn on your G2 controllers. Make sure Oculus home is also running and when you click on the 'devices' tab it sees the headset and all the sensors. Wiggle/hit any buttons but the menu buttons on the touch controllers and make sure they also show up on the device list.
 
-10.	Start the over_test.exe (or whichever file you replaced it with). Give your oculus HMD a little wiggle.
+10.	Start the ovr_test.exe (or whichever file you replaced it with). Give your oculus HMD a little wiggle.
 
 11.	Put on your G2 and start steamVR from the WMR menu
 
