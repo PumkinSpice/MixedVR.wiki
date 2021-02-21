@@ -1,10 +1,8 @@
 Calibrating with Oculus CV1 controllers
 
-Note: huge, HUGE thanks to https://old.reddit.com/user/noneedtoprogram 
+Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedtoprogram) on Reddit!
 
-Here is the original guide: this is this more detail in the process from start to finish!
-
-https://old.reddit.com/r/MixedVR/comments/l42zp4/announcing_oculus_touch_as_mixevr_controller/
+[Here](https://old.reddit.com/r/MixedVR/comments/l42zp4/announcing_oculus_touch_as_mixevr_controller/) is the original guide they wrote: I've just added more detail in the process from start to finish!
 
 Prerequisites:
 
