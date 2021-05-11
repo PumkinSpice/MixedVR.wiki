@@ -4,7 +4,9 @@ For more information and troubleshooting setup, please see the [Mixed VR](https:
 
 Much of this was originally adapted from here: https://github.com/pushrax/OpenVR-SpaceCalibrator/wiki/Oculus-Rift--&-Vive-Trackers-setup -- I just reworked them to be more specific to WMR, and just a tad more details to answer questions many people will have as they set up. Many thanks to Pushrax and the whole space cal dev team for doing all this work to begin with!
 
-MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Much of that is still relevant if you do better with video guides, though he adds a few extra unneeded steps! After following that, come back here to see how to set up Advanced Settings for better SteamVR integration.
+The most up to date video instructions can be found on [Tapping's Youtube](https://www.youtube.com/watch?v=lu7Hwn-5P-k), if you do better with video (and he provides a bunch of other great resources)! After following that, come back here to see how to set up Advanced Settings for better (and essential) SteamVR integration.
+
+MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Can't not give him a shout-out as the first to do this!
 
 ##  Calibrating with Index controllers (and Vive trackers)
 
@@ -39,6 +41,8 @@ MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [
 
 **Prerequisites:** 
 * Install [OpenVR Advanced Settings](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/) on Steam. Please consider donating by [purchasing one of these donation packages](https://store.steampowered.com/search/?developer=OVRAS%20Team). They have done some top notch things here, not just for hybrid setups, but for many other steamVR features. Check out their autoturn feature if you have a strong stomach!
+
+**Note**: Without doing these steps some of your games will not work properly! Some you will have to run from the desktop first or get an error, and some just don't work at all and you just get a grey screen. Alternatively installing [Stop Sign VR](https://store.steampowered.com/app/1196450/Stop_Sign_VR/) and enabling 'grey screen fix' will also fix these incompatibilities... but of course that's not free.
 
 **Steps:**
 1.	In space calibrator, uncheck ‘paste chaperone bounds automatically’
