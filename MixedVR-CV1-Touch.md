@@ -6,7 +6,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 **Prerequisites:**
 
-⦁	[The Touch for SteamVR Dirver](https://github.com/mm0zct/Oculus_Touch_Steam_Link/tree/main/ReleasePackage) 
+⦁	[The Touch for SteamVR Driver](https://github.com/mm0zct/Oculus_Touch_Steam_Link/tree/main/ReleasePackage) 
 
 ⦁	A full CV1 touch kit (HMD, two controllers, at least two sensors)
 
