@@ -6,17 +6,17 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 **Prerequisites:**
 
-⦁	[The Touch for SteamVR Driver](https://github.com/mm0zct/Oculus_Touch_Steam_Link/tree/main/ReleasePackage) 
+* [The Touch for SteamVR Driver](https://github.com/mm0zct/Oculus_Touch_Steam_Link/tree/main/ReleasePackage) 
 
-⦁	A full CV1 touch kit (HMD, two controllers, at least two sensors)
+* A full CV1 touch kit (HMD, two controllers, at least two sensors)
 
-⦁	Something to keep the CV1 HMD moving. I use an osculating fan
+* Something to keep the CV1 HMD moving. I use an osculating fan
 
-⦁	The HMD you want to use. This will work for WMR, Lighthouse HMDs such as Index and Vive (you need BOTH lighthouses and CV1 sensor for lighthouse HMDs), and Quest (Quest will **ONLY WORK WITH ALVR OR VIRTUAL DESKTOP**). It is possible to do this without the HMD's native controllers but it is *much* easier with them. Steps to do this without them coming soon!
+* The HMD you want to use. This will work for WMR, Lighthouse HMDs such as Index and Vive (you need BOTH lighthouses and CV1 sensor for lighthouse HMDs), and Quest (Quest will **ONLY WORK WITH ALVR OR VIRTUAL DESKTOP**). It is possible to do this without the HMD's native controllers but it is *much* easier with them. Steps to do this without them coming soon!
 
-⦁	[OpenVR Space Calibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases)
+* [OpenVR Space Calibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases)
 
-⦁	OpenVR Advanced Settings from [Steam](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/) (for creating a proper steamVR chaperone after setting up the mixedVR system -- required for certain games! Note you can also get this from [GitHub](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases) but Steam will get you the latest stable release and integrate better)
+* OpenVR Advanced Settings from [Steam](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/) (for creating a proper steamVR chaperone after setting up the mixedVR system -- required for certain games! Note you can also get this from [GitHub](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases) but Steam will get you the latest stable release and integrate better)
 
 **Steps:**
 
