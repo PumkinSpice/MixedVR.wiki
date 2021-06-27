@@ -20,7 +20,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 **Steps:**
 
-1.	Have the HMD you want to use all set up with its native home (WMR Portal, Quest's Home, etc), controllers and all. If you're using WMR, follow step 1 & 2 from [here](https://github.com/PumkinSpice/MixedVR/wiki/ReadMe) for general setup guidelines (will eventually have guidelines for Quest as well)
+1.	Have the HMD you want to use all set up with its native home (WMR Portal, Quest's Home, etc), controllers and all. If you're using WMR, follow step 1 & 2 from [here](https://github.com/PumkinSpice/MixedVR/wiki/ReadMe) for general setup guidelines. Guidelines for Quest are similar, but you need to additionally make sure the app you're using to connect to steamVR wirelessly is using 'Staged Tracking' (it's in the 'streaming' section of settings in Virtual Desktop and you will have to look for it on ALVR as I am not familiar with this program).
 
 2.	Once you have everything set up in its native environment and have installed SteamVR and anything extra such as WMR for steamVR, start steamVR. Make sure everything works. You will likely have to disable SteamVR home if you're on a G2.
 
