@@ -40,7 +40,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 8.
 * If using WMR: Plug the power back into the HMD (or plug USB back into the PC) and wait for WMR portal to come up and start working. Turn on your WMR controllers.
-* If using Quest: connect to your PC via ALVR/Virtual Desktop
+* If using Quest: connect to your PC via ALVR/Virtual Desktop but do nothing else yet except make sure you have staged tracking on. Proceed to step 9.
 * If using Vive or Index: Do nothing yet. Proceed to step 9.
 
 9.	Start ovr_test.exe and ovr_dummy.exe. Give your oculus HMD a little wiggle. Pick up an oculus controller and watch the ovr_test.exe window, make sure the state for the controller turns to 0xf. If it doesn't, move the oculus headset around a bit and make sure a sensor can see it.
