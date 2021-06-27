@@ -32,7 +32,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 6.	Close oculus home for now.
 
-7.	Unzip the touch SteamVR driver and copy the whole folder to your steamVR path. The default path is "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers" then open a command line and run:
+7.	Unzip the touch SteamVR driver and copy the whole folder to your steamVR path. The default path is "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers" then open a **PowerShell** command line and run:
 
 > C:\\'Program Files (x86)'\Steam\steamapps\common\SteamVR\bin\win64\vrpathreg adddriver C:\\'Program Files (x86)'\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink
 
