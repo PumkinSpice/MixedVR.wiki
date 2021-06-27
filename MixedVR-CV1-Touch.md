@@ -4,9 +4,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 [Here](https://old.reddit.com/r/MixedVR/comments/l42zp4/announcing_oculus_touch_as_mixevr_controller/) is the original guide they wrote: I've just added more detail in the process from start to finish!
 
-Prerequisites:
-
-**Required:**
+**Prerequisites:**
 
 ⦁	[The Touch for SteamVR Dirver](https://github.com/mm0zct/Oculus_Touch_Steam_Link/tree/main/ReleasePackage) 
 
