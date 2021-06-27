@@ -12,7 +12,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 ⦁	Something to keep the CV1 HMD moving. I use an osculating fan
 
-⦁	The HMD you want to use. This will work for WMR, Lighthouse HMDs such as Index and Vive (you need BOTH lighthouses and CV1 sensor for lighthouse HMDs), and Quest (Quest will **ONLY WORK WITH ALVR OR VIRTUAL DESKTOP**)
+⦁	The HMD you want to use. This will work for WMR, Lighthouse HMDs such as Index and Vive (you need BOTH lighthouses and CV1 sensor for lighthouse HMDs), and Quest (Quest will **ONLY WORK WITH ALVR OR VIRTUAL DESKTOP**). It is possible to do this without the HMD's native controllers but it is *much* easier with them. Steps to do this without them coming soon!
 
 ⦁	[OpenVR Space Calibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases)
 
