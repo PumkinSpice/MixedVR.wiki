@@ -8,29 +8,13 @@ Prerequisites:
 
 **Required:**
 
-⦁	The Touch steamVR Driver: https://drive.google.com/file/d/1IQN9OT5uEIVO9GjIQn7RH2FthrSPl2qF/view
+⦁	[The Touch for SteamVR Dirver](https://github.com/mm0zct/Oculus_Touch_Steam_Link/tree/main/ReleasePackage) 
 
 ⦁	A full CV1 touch kit (HMD, two controllers, at least two sensors)
 
-⦁	OpenVR Space Calibrator
+⦁	[OpenVR Space Calibrator](https://github.com/pushrax/OpenVR-SpaceCalibrator/releases)
 
-**Optional**
-
-⦁	Other files to use with the SteamVR Driver:
-
-https://drive.google.com/file/d/1OAGD8qdRdRHoQamzFshMyeIhYAsOF9TX/view
- -- improved haptics (run this exe instead of the one from Touch SteamVR Driver)
-
-https://drive.google.com/file/d/1wb8A7Vm71WNRclRms2Q-rzVIXfapU248/view
--- max haptics (run this exe instead of the one from Touch SteamVR Driver)
-
-https://drive.google.com/file/d/1-ba9dATRl6BcrKL88aayfn7G07VT9FPw/view 
--- basic skeletal input (replace the dll of the same name in the Oculus SteamVR Driver folder)
-
-https://drive.google.com/file/d/1WSmpc-jI-jIa7prmv2qUmeiEf50Mwo_m/view 
--- run these two files instead of the original exe file if you have a multi-monitor setup
-
-⦁	OpenVR Advanced Settings (for creating a proper steamVR chaperone after setting up the mixedVR system -- required for certain games!)
+⦁	OpenVR Advanced Settings from [Steam](https://store.steampowered.com/app/1009850/OVR_Advanced_Settings/) (for creating a proper steamVR chaperone after setting up the mixedVR system -- required for certain games! Note you can also get this from [GitHub](https://github.com/OpenVR-Advanced-Settings/OpenVR-AdvancedSettings/releases) but Steam will get you the latest stable release and integrate better)
 
 **Steps:**
 
