@@ -1,4 +1,4 @@
-Calibrating with Oculus CV1 controllers
+**Calibrating with Oculus CV1 controllers**
 
 Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedtoprogram) on Reddit!
 
