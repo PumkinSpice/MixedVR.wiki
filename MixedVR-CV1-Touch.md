@@ -40,7 +40,7 @@ Note: huge, HUGE thanks to [noneedtoprogram](https://old.reddit.com/user/noneedt
 
 8.	Plug the power back into the HMD (or plug USB back into the PC) and wait for WMR home to come up and start working. Turn on your native HMD's controllers. Make sure Oculus home is also running and when you click on the 'devices' tab it sees the headset and all the sensors. Wiggle/hit any buttons but the menu buttons on the touch controllers and make sure they also show up on the device list.
 
-9.	Start ovr_test.exe and ovr_dummy.exe. Give your oculus HMD a little wiggle. pick up an oculus controller and watch the ovr_test.exe window, make sure the state for the controller turns to 0xf. If it doesn't, move the oculus headset around a bit and make sure a sensor can see it.
+9.	Start ovr_test.exe and ovr_dummy.exe. Give your oculus HMD a little wiggle. Pick up an oculus controller and watch the ovr_test.exe window, make sure the state for the controller turns to 0xf. If it doesn't, move the oculus headset around a bit and make sure a sensor can see it.
 
 10.	Put on your HMD and start steamVR from its native environment
 
