@@ -8,6 +8,8 @@ The most up to date video instructions can be found on [Tapping's Youtube](https
 
 MRTV did [a video guide](https://www.youtube.com/watch?v=r_SepHooREo) based on [my original instructions](https://old.reddit.com/r/virtualreality/comments/e1nemp/psa_heres_the_costsetup_for_index_controllers_on/). Can't not give him a shout-out as the first to do this!
 
+Note: this guide will always have the most up to date instructions! SteamVR is constantly updating and causing new behaviors and issues and editing a text document is always faster than new videos. I try and update as soon as there is a change: sometimes it takes a few weeks, but nearly always faster than video! Before asking questions, PLEASE see the [Troubleshooting FAQ](https://github.com/PumkinSpice/MixedVR/wiki/ReadMe#troubleshooting).
+
 ##  Calibrating with Index controllers (and Vive trackers)
 
 **Prerequisites:** 
